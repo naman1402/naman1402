@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
+  <img src="asssets/banner.gif" alt="Profile banner" width="100%" />
+</div>
 
-<!--
-**naman1402/naman1402** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I am Naman
 
-Here are some ideas to get you started:
+Blockchain developer focused on backend systems, blockchain infrastructure, and smart contracts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as a full-stack developer at [Syntax Studios](https://syntaxstudios.xyz/).
+
+## Learning and Research
+
+-> Researching DeFi protocols, interoperability solutions, and data-availability/rollup systems.
+
+## Contact
+
+- Email: [mohnaninaman@gmail.com](mailto:mohnaninaman@gmail.com)
+- X: [@naman_1402](https://x.com/naman_1402)
