@@ -5,7 +5,9 @@
 
 I build backend systems, blockchain infrastructure, and smart contracts.
 
-Currently working as a full-stack developer at [Syntax Studios](https://syntaxstudios.xyz/).
+Currently a blockchain engineer at [Rath Finance](https://rath.fi), where I am working on DeFi infra.
+
+Previously worked as a full-stack developer at [Syntax Studios](https://syntaxstudios.xyz/). 
 
 Also learning and researching DeFi protocols, interoperability, and data-availability/rollup systems.
 
@@ -21,15 +23,6 @@ Also learning and researching DeFi protocols, interoperability, and data-availab
 - **[network-programming-go](https://github.com/naman1402/network-programming-go)** - Notes and code examples from reading *Network Programming with Go*.
 - **[FHE-project](https://github.com/naman1402/FHE-project)** - In-progress fhEVM prototype for confidential smart contract execution.
 
-## Most Used Languages
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=naman1402&layout=compact&theme=github_dark&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=naman1402&layout=compact&theme=default&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naman1402&layout=compact&hide_border=true" alt="Most used languages" />
-  </picture>
-</div>
 
 ## Contact
 
